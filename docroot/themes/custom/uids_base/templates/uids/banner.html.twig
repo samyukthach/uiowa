@@ -53,7 +53,7 @@
         {# Pre-title should only display if title is also being displayed. #}
         {% if banner_pre_title is not empty %}
           {% set banner_pre_title_heading = {
-            'headline_level': 'div',
+            'headline_level': 'h2',
             'headline_class' : headline_class|filter(class => class != 'headline--highlight')|merge(['banner__pre-title']),
             'headline_text' : banner_pre_title,
           } %}
